@@ -8,8 +8,7 @@ Tested for compatibility across:
 
 - Gmail (Web & Mobile)
 - Outlook (Desktop, Web, Mobile)
-- Apple Mail (macOS & iOS)
-- Yahoo Mail
+
 
 ## Assets
 
