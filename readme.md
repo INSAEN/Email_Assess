@@ -2,6 +2,15 @@
 
 IT Service Desk ticket notification — HTML email template.
 
+## Preview
+
+![Email Template Demo](./assest/image.png)
+
+## Live Preview
+
+[View Live Template](https://insaen.github.io/Email_Assess/TicketNoti.html)
+
+
 ## Email Compatibility
 
 Tested for compatibility across:
@@ -9,11 +18,13 @@ Tested for compatibility across:
 - Gmail (Web & Mobile)
 - Outlook (Desktop, Web, Mobile)
 
+📄 [View Compatibility Report (PDF)](./email-compatibility-report.pdf)
+
 
 ## Assets
 
-Logo hosted on Cloudinary:
+Hosted on Cloudinary:
 
-```
-https://res.cloudinary.com/dnlea05ys/image/upload/v1787461093/ChatGPT_Image_Aug_23_2026_10_14_04_AM_kpyxlb.png
-```
+- **Header Logo:** `https://res.cloudinary.com/dnlea05ys/image/upload/v1787529994/FinalPROD_stsnwl.png`
+- **Brand Logo:** `https://res.cloudinary.com/dnlea05ys/image/upload/v1787461094/Trackora_dbxwfb.png`
+
